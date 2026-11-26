@@ -9,6 +9,7 @@ Name: nswdpc-elemental-modeladmin-extensions
 DNADesign\Elemental\Models\BaseElement:
   extensions:
     - 'NSWDPC\Elemental\ModelAdmin\Extensions\MoveElementExtension'
+    - 'NSWDPC\Elemental\ModelAdmin\Extensions\AddToPageExtension'
     - 'NSWDPC\Elemental\ModelAdmin\Extensions\ElementSearchExtension'
 DNADesign\Elemental\Models\ElementalArea:
   extensions:

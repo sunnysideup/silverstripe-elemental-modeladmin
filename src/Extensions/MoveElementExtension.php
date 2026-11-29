@@ -108,9 +108,7 @@ class MoveElementExtension extends Extension
             // Find matching relations and add ID suffix in one step
             foreach ($has_one as $relationName => $relationClass) {
                 if (in_array($relationClass, $sourceClasses)) {
-                    if (! isset($allRelations[$class])) {
-                        $allRelations[$class] = [];
-                    }
+                    $allRelations[$class] ??= [];
 
                     $allRelations[$class][] = $relationName . 'ID';
                 }

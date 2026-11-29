@@ -133,7 +133,10 @@ class MoveElementExtension extends Extension
         if ($cache->has($cacheKey)) {
             $list = $cache->get($cacheKey);
             try {
-                $list = unserialize($list);
+                $list = unserialize((string) $list, ['allowed_classes' => false]);
+                if (! is_array($list)) {
+                    $list = null;
+                }
             } catch (Exception) {
                 // Handle unserialization error
                 $list = null;

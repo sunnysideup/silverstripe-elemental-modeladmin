@@ -26,19 +26,3 @@ public function getManagedModels() { ... }
 #[Override]
 public function getEditForm($id = null, $fields = null) { ... }
 ```
-
-### Deprecated Method Replacements
-
-⚠️ **Replace `CMSEditLink()` with `getCMSEditLink()`**
-
-The `CMSEditLink()` method has been removed. Update all calls:
-
-```php
-// Before
-$sibling->CMSEditLink(true)
-
-// After
-$sibling->getCMSEditLink(true)
-```
-
-**Files affected:** `src/Extensions/ElementSearchExtension.php:122`

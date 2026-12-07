@@ -61,7 +61,7 @@ class ElementSearchExtension extends Extension
             $areaTitle = _t('ElementalModelAdmin.MAIN_CONTENT_BLOCKS', 'Main content blocks');
         }
 
-        return '<strong>Page:</strong> <a href="' . $page->CMSEditLink() . '">' . trim(trim(((string) $parent->OwnerTitleAndDescription())), '-') . '</a>' .
+        return '<strong>Page:</strong> <a href="' . $page->getCMSEditLink() . '">' . trim(trim(((string) $parent->OwnerTitleAndDescription())), '-') . '</a>' .
             '<br />' .
             '<strong> ↳ ' . $areaTitle . ':</strong> ' . $this->SiblingList();
     }
